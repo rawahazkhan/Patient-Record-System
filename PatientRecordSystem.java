@@ -167,9 +167,3 @@ public class PatientRecordSystem {
         outPatient.displayOutPatientInfo(); 
     } 
 } 
-
-/* --------------- 
- *  Code by RZK 
- *  SE-241023 
- *  
- */ 
